@@ -1,0 +1,20 @@
+.content{border: 2px solid black;}
+.content{width: 90px ;height: 100px;}
+.content{padding: 12px 12px 12px 12px;}
+.content{border-radius: 25px ;}
+.content{margin: 18px 22px 31px 56px;}
+.a{color: rgb(221, 145, 145);}
+.b{color: cadetblue;}
+.c{color: rgb(180, 77, 77);}
+.d{color: rgb(9, 83, 81);}
+.e{color: rgb(128, 81, 81);}
+.f{color: rgb(124, 122, 120);}
+.g{color: rgb(146, 125, 100);}
+.h{color: rgb(119, 168, 119);}
+.i{color: rgb(136, 119, 91);}
+.j{color: rgb(117, 117, 170);}
+.k{background-color: antiquewhite;}
+#abc{background-color:  rgb(154, 198, 199);}
+#def{background-color: rgb(214, 204, 190);}
+#ghi{background-color: rgb(206, 201, 195);}
+#jkl{background-color: rgb(154, 198, 199);}
